@@ -1,4 +1,7 @@
 {
-  "views": 34068,
-  "updated": "December 28, 2026"
+  "updated": "December 28, 2026",
+  "brakes-fail": 63233,
+  "turn-left": 34068,
+  "move-over": 21726,
+  "stop-line": 18213
 }
