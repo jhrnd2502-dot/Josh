@@ -1,8 +1,9 @@
 {
   "updated": "December 29, 2026",
-  "total": 157000,
+  "total": 137240,
   "brakes-fail": 63233,
   "turn-left": 34068,
   "move-over": 21726,
-  "stop-line": 18213
+  "stop-line": 18213,
+  "original_reported_total": 157000
 }
